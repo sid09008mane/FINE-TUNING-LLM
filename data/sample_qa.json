@@ -1,0 +1,42 @@
+[
+  {
+    "context": "Paris is the capital of France. It is known for the Eiffel Tower.",
+    "question": "What is the capital of France?",
+    "answers": {
+      "text": ["Paris"],
+      "answer_start": [0]
+    }
+  },
+  {
+    "context": "The Pacific Ocean is the largest ocean on Earth.",
+    "question": "Which ocean is the largest on Earth?",
+    "answers": {
+      "text": ["Pacific Ocean"],
+      "answer_start": [4]
+    }
+  },
+  {
+    "context": "Python is a popular programming language created by Guido van Rossum.",
+    "question": "Who created Python?",
+    "answers": {
+      "text": ["Guido van Rossum"],
+      "answer_start": [51]
+    }
+  },
+  {
+    "context": "The Amazon rainforest is located primarily in South America.",
+    "question": "Where is the Amazon rainforest located?",
+    "answers": {
+      "text": ["South America"],
+      "answer_start": [48]
+    }
+  },
+  {
+    "context": "Mount Everest is the tallest mountain above sea level.",
+    "question": "What is the tallest mountain above sea level?",
+    "answers": {
+      "text": ["Mount Everest"],
+      "answer_start": [0]
+    }
+  }
+]
